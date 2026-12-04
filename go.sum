@@ -1,5 +1,5 @@
-github.com/OpenRouterTeam/go-sdk v0.9.162 h1:dLWN+FGMc8phVaYZxtOBVRyzn8S+9RCzObHi6fvxnRY=
-github.com/OpenRouterTeam/go-sdk v0.9.162/go.mod h1:4a0ze9dCIvO81DQGO5ZmCZsHLCmglMwwp8pZfKkEicE=
+github.com/OpenRouterTeam/go-sdk v0.9.170 h1:ieAmhLP81XrU32I7sSP+sdYWdzwlx3kxprHM3HhyfjM=
+github.com/OpenRouterTeam/go-sdk v0.9.170/go.mod h1:4a0ze9dCIvO81DQGO5ZmCZsHLCmglMwwp8pZfKkEicE=
 github.com/andybalholm/brotli v1.3.0 h1:IdkhjSe/+34U+fP7FSR2Q6Poj1hnHUa2GoWmzXJd6qY=
 github.com/andybalholm/brotli v1.3.0/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
