@@ -2,6 +2,7 @@ import { i18n } from '@/i18n'
 
 export const USER_LANGUAGE_EN = 'en'
 export const USER_LANGUAGE_FR = 'fr'
+export const USER_LANGUAGE_AR = 'ar'
 export const USER_THEME_DEFAULT = 'default'
 export const USER_THEME_BLUE = 'blue'
 export const USER_THEME_SLATE = 'slate'
@@ -64,6 +65,7 @@ export function readStoredLocale() {
   try {
     const stored = localStorage.getItem('_flocale')
     if (stored === USER_LANGUAGE_FR) return USER_LANGUAGE_FR
+    if (stored === USER_LANGUAGE_AR) return USER_LANGUAGE_AR
   } catch (_) {}
   return USER_LANGUAGE_EN
 }

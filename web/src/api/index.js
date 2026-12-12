@@ -10,7 +10,7 @@ const api = axios.create({
 function localeHeaders() {
   try {
     const locale = typeof localStorage !== 'undefined' && localStorage.getItem('_flocale')
-    if (locale === 'en' || locale === 'fr') {
+    if (locale === 'en' || locale === 'fr' || locale === 'ar') {
       return { 'Accept-Language': locale }
     }
   } catch (_) {}
