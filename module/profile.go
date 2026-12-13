@@ -21,7 +21,7 @@ var (
 // UpdateProfileRequest is the body for updating your profile.
 type UpdateProfileRequest struct {
 	Name     string `json:"name" validate:"omitempty,max=255" label:"Name"`
-	Language string `json:"language" validate:"required,oneof=en fr" label:"Language"`
+	Language string `json:"language" validate:"required,oneof=en fr ar" label:"Language"`
 	Theme    string `json:"theme" validate:"required,oneof=default blue slate emerald dark" label:"Theme"`
 }
 

@@ -1,0 +1,580 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "access_denied_to_workspace"
+msgstr "تم رفض الوصول إلى مساحة العمل."
+
+msgid "account_not_active"
+msgstr "الحساب غير نشط."
+
+msgid "account_with_email_already_exists"
+msgstr "يوجد حساب بهذا البريد الإلكتروني بالفعل."
+
+msgid "account_with_email_exists"
+msgstr "يوجد حساب بهذا البريد الإلكتروني بالفعل."
+
+msgid "access_key_not_found"
+msgstr "لم يُعثر على مفتاح الوصول."
+
+msgid "api_key_not_found"
+msgstr "لم يُعثر على مفتاح API."
+
+msgid "cannot_delete_own_account"
+msgstr "لا يمكنك حذف حسابك."
+
+msgid "current_password_incorrect"
+msgstr "كلمة المرور الحالية غير صحيحة."
+
+msgid "current_password_required"
+msgstr "كلمة المرور الحالية مطلوبة."
+
+msgid "failed_check_access"
+msgstr "فشل التحقق من الوصول."
+
+msgid "failed_load_workspace"
+msgstr "فشل تحميل مساحة العمل."
+
+msgid "failed_check_maintenance"
+msgstr "فشل التحقق من وضع الصيانة."
+
+msgid "failed_accept_invite"
+msgstr "فشل قبول الدعوة."
+
+msgid "failed_complete_registration"
+msgstr "فشل إكمال التسجيل."
+
+msgid "failed_complete_setup"
+msgstr "فشل إكمال الإعداد."
+
+msgid "failed_create_access_key"
+msgstr "فشل إنشاء مفتاح الوصول."
+
+msgid "failed_create_api_key"
+msgstr "فشل إنشاء مفتاح API."
+
+msgid "failed_create_invite"
+msgstr "فشل إنشاء الدعوة."
+
+msgid "failed_create_session"
+msgstr "فشل إنشاء الجلسة."
+
+msgid "failed_create_user"
+msgstr "فشل إنشاء المستخدم."
+
+msgid "failed_create_workspace"
+msgstr "فشل إنشاء مساحة العمل."
+
+msgid "failed_upload_document"
+msgstr "فشل رفع المستند."
+
+msgid "failed_list_documents"
+msgstr "فشل عرض قائمة المستندات."
+
+msgid "failed_search_documents"
+msgstr "فشل البحث في المستندات."
+
+msgid "failed_update_document"
+msgstr "فشل تحديث المستند."
+
+msgid "failed_delete_document"
+msgstr "فشل حذف المستند."
+
+msgid "document_not_found"
+msgstr "لم يُعثر على المستند."
+
+msgid "invalid_document_id"
+msgstr "معرّف المستند غير صالح."
+
+msgid "not_implemented"
+msgstr "غير مُنفّذ."
+
+msgid "insufficient_permissions"
+msgstr "صلاحيات غير كافية."
+
+msgid "no_permission_manage_documents"
+msgstr "ليست لديك صلاحية إدارة المستندات في مساحة العمل هذه."
+
+msgid "failed_delete_access_key"
+msgstr "فشل حذف مفتاح الوصول."
+
+msgid "failed_delete_api_key"
+msgstr "فشل حذف مفتاح API."
+
+msgid "failed_delete_invite"
+msgstr "فشل حذف الدعوة."
+
+msgid "failed_delete_user"
+msgstr "فشل حذف المستخدم."
+
+msgid "failed_delete_workspace"
+msgstr "فشل حذف مساحة العمل."
+
+msgid "failed_get_access_key"
+msgstr "فشل جلب مفتاح الوصول."
+
+msgid "failed_get_api_key"
+msgstr "فشل جلب مفتاح API."
+
+msgid "failed_get_invite"
+msgstr "فشل جلب الدعوة."
+
+msgid "failed_get_settings"
+msgstr "فشل جلب الإعدادات."
+
+msgid "failed_get_user"
+msgstr "فشل جلب المستخدم."
+
+msgid "failed_get_workspace"
+msgstr "فشل جلب مساحة العمل."
+
+msgid "failed_get_workspace_stats"
+msgstr "فشل جلب إحصاءات مساحة العمل."
+
+msgid "failed_get_profile"
+msgstr "فشل جلب الملف الشخصي."
+
+msgid "failed_get_me"
+msgstr "فشل جلب الجهة المُصادَق عليها."
+
+msgid "failed_list_access_keys"
+msgstr "فشل عرض قائمة مفاتيح الوصول."
+
+msgid "failed_list_session_memories"
+msgstr "فشل عرض قائمة ذكريات الجلسة."
+
+msgid "failed_list_api_keys"
+msgstr "فشل عرض قائمة مفاتيح API."
+
+msgid "failed_list_invites"
+msgstr "فشل عرض قائمة الدعوات."
+
+msgid "failed_list_workspace_members"
+msgstr "فشل عرض قائمة أعضاء مساحة العمل."
+
+msgid "failed_list_users"
+msgstr "فشل عرض قائمة المستخدمين."
+
+msgid "failed_list_workspaces"
+msgstr "فشل عرض قائمة مساحات العمل."
+
+msgid "failed_list_github_installations"
+msgstr "فشل عرض قائمة تثبيتات GitHub."
+
+msgid "failed_attach_github_installation"
+msgstr "فشل ربط تثبيت GitHub."
+
+msgid "github_installation_not_found"
+msgstr "لم يُعثر على تثبيت GitHub."
+
+msgid "failed_process_request"
+msgstr "فشلت معالجة الطلب."
+
+msgid "failed_reject_invite"
+msgstr "فشل رفض الدعوة."
+
+msgid "failed_reset_password"
+msgstr "فشلت إعادة تعيين كلمة المرور."
+
+msgid "failed_update_profile"
+msgstr "فشل تحديث الملف الشخصي."
+
+msgid "failed_update_settings"
+msgstr "فشل تحديث الإعدادات."
+
+msgid "failed_update_user"
+msgstr "فشل تحديث المستخدم."
+
+msgid "failed_update_workspace"
+msgstr "فشل تحديث مساحة العمل."
+
+msgid "failed_update_workspace_member"
+msgstr "فشل تحديث عضو مساحة العمل."
+
+msgid "failed_delete_workspace_member"
+msgstr "فشل حذف عضو مساحة العمل."
+
+msgid "forgot_password_success"
+msgstr "إذا كان هناك حساب بهذا البريد الإلكتروني، فستصلك قريبًا رسالة برابط إعادة تعيين كلمة المرور."
+
+msgid "invalid_access_key_id"
+msgstr "معرّف مفتاح الوصول غير صالح."
+
+msgid "invalid_access_key"
+msgstr "مفتاح الوصول غير صالح."
+
+msgid "invalid_message_id"
+msgstr "معرّف الرسالة غير صالح."
+
+msgid "invalid_memory_id"
+msgstr "معرّف الذاكرة غير صالح."
+
+msgid "invalid_session_labels"
+msgstr "تسميات الجلسة غير صالحة."
+
+msgid "invalid_session_reference"
+msgstr "معرّف الجلسة أو تسمياتها مطلوبة."
+
+msgid "invalid_access_key_permissions"
+msgstr "صلاحيات مفتاح الوصول غير صالحة."
+
+msgid "access_key_permission_denied"
+msgstr "لا يمكنك منح إلا الصلاحيات التي تملكها."
+
+msgid "invalid_api_key_id"
+msgstr "معرّف مفتاح API غير صالح."
+
+msgid "invalid_api_key"
+msgstr "مفتاح API غير صالح."
+
+msgid "invalid_or_expired_session"
+msgstr "الجلسة غير صالحة أو منتهية."
+
+msgid "invalid_route_configuration"
+msgstr "إعداد المسار غير صالح."
+
+msgid "invalid_expires_at_format"
+msgstr "صيغة expiresAt غير صالحة."
+
+msgid "invalid_invite_id"
+msgstr "معرّف الدعوة غير صالح."
+
+msgid "invalid_or_expired_invite_token"
+msgstr "رمز الدعوة غير صالح أو منتهٍ."
+
+msgid "invalid_token"
+msgstr "الرمز غير صالح."
+
+msgid "invalid_user_id"
+msgstr "معرّف المستخدم غير صالح."
+
+msgid "invalid_username_or_password"
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة."
+
+msgid "invalid_workspace_id"
+msgstr "معرّف مساحة العمل غير صالح."
+
+msgid "invalid_tool_request"
+msgstr "طلب الأداة غير صالح."
+
+msgid "invite_email_mismatch"
+msgstr "أُرسلت هذه الدعوة إلى عنوان بريد إلكتروني مختلف."
+
+msgid "invite_expired"
+msgstr "انتهت صلاحية الدعوة."
+
+msgid "invite_no_longer_valid"
+msgstr "لم تعد الدعوة صالحة."
+
+msgid "invite_not_found"
+msgstr "لم يُعثر على الدعوة."
+
+msgid "login_successful"
+msgstr "تم تسجيل الدخول بنجاح."
+
+msgid "logout_successful"
+msgstr "تم تسجيل الخروج بنجاح."
+
+msgid "me_requires_key_header"
+msgstr "الترويسة X-API-Key أو X-Access-Key مطلوبة."
+
+msgid "maintenance_mode_enabled"
+msgstr "وضع الصيانة مفعّل."
+
+msgid "no_permission_delete_workspace"
+msgstr "ليست لديك صلاحية حذف مساحة العمل هذه."
+
+msgid "no_permission_update_workspace"
+msgstr "ليست لديك صلاحية تحديث مساحة العمل هذه."
+
+msgid "no_permission_manage_workspace_members"
+msgstr "ليست لديك صلاحية إدارة أعضاء مساحة العمل."
+
+msgid "no_permission_manage_workspace_access_keys"
+msgstr "ليست لديك صلاحية إدارة مفاتيح الوصول لمساحة العمل."
+
+msgid "not_authenticated"
+msgstr "غير مُصادَق عليه."
+
+msgid "password_reset_success"
+msgstr "تمت إعادة تعيين كلمة المرور بنجاح."
+
+msgid "pending_invite_already_exists"
+msgstr "توجد دعوة معلّقة بالفعل."
+
+msgid "platform_already_installed"
+msgstr "المنصة مثبّتة بالفعل."
+
+msgid "profile_updated_successfully"
+msgstr "تم تحديث الملف الشخصي بنجاح."
+
+msgid "registration_successful"
+msgstr "تم التسجيل بنجاح."
+
+msgid "reset_link_invalid_or_expired"
+msgstr "رابط إعادة التعيين غير صالح أو منتهٍ."
+
+msgid "settings_updated_successfully"
+msgstr "تم تحديث الإعدادات بنجاح."
+
+msgid "setup_completed_successfully"
+msgstr "اكتمل الإعداد بنجاح."
+
+msgid "tool_not_found"
+msgstr "لم يُعثر على الأداة."
+
+msgid "user_already_workspace_member"
+msgstr "هذا المستخدم عضو في مساحة العمل بالفعل."
+
+msgid "user_not_found"
+msgstr "لم يُعثر على المستخدم."
+
+msgid "user_with_email_already_registered"
+msgstr "يوجد مستخدم مسجّل بهذا البريد الإلكتروني بالفعل."
+
+msgid "user_with_email_exists"
+msgstr "يوجد مستخدم بهذا البريد الإلكتروني بالفعل."
+
+msgid "workspace_not_found"
+msgstr "لم يُعثر على مساحة العمل."
+
+msgid "billing_free_plan_default"
+msgstr "Hobby هي الخطة المجانية الافتراضية بالفعل."
+
+msgid "failed_create_billing_checkout_session"
+msgstr "فشل إنشاء جلسة الدفع للفوترة."
+
+msgid "failed_create_billing_portal_session"
+msgstr "فشل إنشاء جلسة بوابة الفوترة."
+
+msgid "failed_get_billing_status"
+msgstr "فشل جلب حالة الفوترة."
+
+msgid "failed_get_billing_usage"
+msgstr "فشل جلب استخدام الفوترة."
+
+msgid "invalid_billing_amount"
+msgstr "أدخل مبلغًا لا يقل عن 1 دولار."
+
+msgid "stripe_billing_available_after_purchase"
+msgstr "تتوفر فوترة Stripe بعد أول عملية شراء."
+
+msgid "invalid_billing_plan"
+msgstr "خطة الفوترة غير صالحة."
+
+msgid "invalid_stripe_webhook"
+msgstr "Webhook من Stripe غير صالح."
+
+msgid "invalid_github_webhook"
+msgstr "Webhook من GitHub غير صالح."
+
+msgid "invalid_webhook_payload"
+msgstr "حمولة Webhook غير صالحة."
+
+msgid "stripe_billing_available_after_upgrade"
+msgstr "تتوفر فوترة Stripe بعد الترقية."
+
+msgid "stripe_billing_not_configured"
+msgstr "فوترة Stripe غير مُهيّأة."
+
+msgid "workspace_subscription_not_found"
+msgstr "لم يُعثر على اشتراك مساحة العمل."
+
+msgid "workspace_member_not_found"
+msgstr "لم يُعثر على عضو مساحة العمل."
+
+msgid "agent_not_found"
+msgstr "لم يُعثر على الوكيل."
+
+msgid "invalid_agent_name"
+msgstr "اسم الوكيل غير صالح."
+
+msgid "invalid_agent_card_path"
+msgstr "مسار بطاقة الوكيل غير صالح."
+
+msgid "agent_card_pending"
+msgstr "لم تُجلب بطاقة الوكيل من أي نسخة بعد."
+
+msgid "invalid_agent_version"
+msgstr "إصدار الوكيل غير صالح."
+
+msgid "invalid_agent_lb_strategy"
+msgstr "استراتيجية موازنة الحمل غير صالحة."
+
+msgid "failed_agent_request"
+msgstr "فشل إكمال طلب الوكيل."
+
+msgid "instance_not_found"
+msgstr "لم يُعثر على النسخة."
+
+msgid "invalid_instance_id"
+msgstr "معرّف النسخة غير صالح."
+
+msgid "failed_instance_request"
+msgstr "فشل إكمال طلب النسخة."
+
+msgid "check_not_found"
+msgstr "لم يُعثر على فحص السلامة."
+
+msgid "invalid_check_id"
+msgstr "معرّف فحص السلامة غير صالح."
+
+msgid "unsupported_check_type"
+msgstr "نوع فحص السلامة غير مدعوم. استخدم ttl أو http أو tcp."
+
+msgid "invalid_check_path"
+msgstr "يجب أن يبدأ مسار فحص HTTP بالرمز / وألا يحتوي على مسافات."
+
+msgid "invalid_check_scheme"
+msgstr "يجب أن يكون مخطط فحص HTTP هو http أو https."
+
+msgid "invalid_check_timing"
+msgstr "توقيت الفحص غير صالح. تحتاج فحوص TTL إلى ttl، ويجب أن تكون مهلة الانتظار أقصر من الفاصل الزمني."
+
+msgid "check_not_reportable"
+msgstr "لا يمكن التبليغ إلا عن فحوص TTL."
+
+msgid "failed_check_request"
+msgstr "فشل إكمال طلب فحص السلامة."
+
+msgid "intention_not_found"
+msgstr "لم يُعثر على النية."
+
+msgid "invalid_intention_id"
+msgstr "معرّف النية غير صالح."
+
+msgid "invalid_intention_action"
+msgstr "إجراء النية غير صالح."
+
+msgid "failed_intention_request"
+msgstr "فشل إكمال طلب النية."
+
+msgid "integration_not_found"
+msgstr "لم يُعثر على التكامل."
+
+msgid "invalid_integration_id"
+msgstr "معرّف التكامل غير صالح."
+
+msgid "invalid_integration_config"
+msgstr "إعدادات التكامل غير صالحة لهذا النوع."
+
+msgid "failed_integration_request"
+msgstr "فشل إكمال طلب التكامل."
+
+msgid "kv_not_found"
+msgstr "لم يُعثر على المفتاح."
+
+msgid "invalid_kv_key"
+msgstr "المفتاح غير صالح."
+
+msgid "failed_kv_request"
+msgstr "فشل إكمال طلب المفتاح."
+
+msgid "traffic_not_found"
+msgstr "لم يُعثر على استدعاء البوابة."
+
+msgid "invalid_traffic_id"
+msgstr "معرّف استدعاء البوابة غير صالح."
+
+msgid "failed_traffic_request"
+msgstr "فشل إكمال طلب الحركة."
+
+msgid "waiting_for_first_check"
+msgstr "بانتظار الفحص الأول"
+
+msgid "waiting_for_first_report"
+msgstr "بانتظار التبليغ الأول"
+
+msgid "identity_not_found"
+msgstr "لم يُعثر على هوية الوكيل."
+
+msgid "identity_already_exists"
+msgstr "توجد هوية بهذا الاسم للوكيل بالفعل."
+
+msgid "invalid_identity_config"
+msgstr "تحتاج هويات المصادقة الأساسية إلى اسم مستخدم، ويجب ألا تحتوي هويات مفاتيح API على اسم مستخدم."
+
+msgid "failed_identity_request"
+msgstr "فشل إكمال طلب هوية الوكيل."
+
+msgid "unsupported_grant_type"
+msgstr "نوع المنح غير مدعوم. استخدم client_credentials."
+
+msgid "invalid_client"
+msgstr "بيانات اعتماد العميل غير صالحة."
+
+msgid "protection_not_found"
+msgstr "لم يُعثر على حماية الوكيل."
+
+msgid "invalid_protection_config"
+msgstr "تحتاج حمايات المصادقة الأساسية إلى اسم مستخدم، ويجب ألا تحتوي أنواع الحماية الأخرى على اسم مستخدم."
+
+msgid "failed_protection_request"
+msgstr "فشل إكمال طلب حماية الوكيل."
+
+msgid "too_many_requests"
+msgstr "طلبات كثيرة جدًا. يُرجى المحاولة لاحقًا."
+
+msgid "workspace_owner_protected"
+msgstr "لا يمكن تغيير مالك مساحة العمل أو إزالته."
+
+msgid "route_not_found"
+msgstr "لم يُعثر على المسار."
+
+msgid "invalid_request"
+msgstr "الطلب غير صالح."
+
+msgid "invalid_event_id"
+msgstr "معرّف الحدث غير صالح."
+
+msgid "event_not_found"
+msgstr "لم يُعثر على الحدث."
+
+msgid "failed_list_events"
+msgstr "فشل عرض قائمة الأحداث."
+
+msgid "failed_get_event"
+msgstr "فشل جلب الحدث."
+
+msgid "invalid_agent_identity"
+msgstr "هوية الوكيل غير صالحة."
+
+msgid "unknown_source_instance"
+msgstr "نسخة المصدر غير معروفة لهذا الوكيل."
+
+msgid "a2a_call_denied"
+msgstr "لا توجد نية تسمح لهذا الوكيل بإجراء هذا الاستدعاء."
+
+msgid "skill_not_found"
+msgstr "لا يوجد وكيل في مساحة العمل يعلن عن هذه المهارة."
+
+msgid "task_not_found"
+msgstr "لم يُعثر على المهمة."
+
+msgid "no_healthy_instance"
+msgstr "لا توجد نسخة وكيل سليمة متاحة."
+
+msgid "agent_unreachable"
+msgstr "تعذّر الوصول إلى نسخة الوكيل."
+
+msgid "failed_a2a_request"
+msgstr "فشل إكمال طلب A2A."
+
+msgid "failed_catalog_request"
+msgstr "فشل تحميل كتالوج الوكلاء."
+
+msgid "invalid_chat_id"
+msgstr "معرّف المحادثة غير صالح."
+
+msgid "chat_not_found"
+msgstr "لم يُعثر على المحادثة."
+
+msgid "chat_not_configured"
+msgstr "يحتاج المساعد إلى مزوّد ذكاء اصطناعي. اضبط app.llm في الإعدادات."
+
+msgid "chat_busy"
+msgstr "ما زال المساعد يجيب عن الرسالة الأخيرة."
+
+msgid "failed_chat_request"
+msgstr "فشل إكمال طلب المساعد."

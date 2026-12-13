@@ -92,6 +92,7 @@
                   >
                     <option value="en">{{ $t('nav.english') }}</option>
                     <option value="fr">{{ $t('nav.french') }}</option>
+                    <option value="ar">{{ $t('nav.arabic') }}</option>
                   </select>
                 </div>
               </div>

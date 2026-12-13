@@ -22,6 +22,7 @@ const (
 	UserProviderGoogle = "google"
 	UserLanguageEN     = "en"
 	UserLanguageFR     = "fr"
+	UserLanguageAR     = "ar"
 	UserThemeDefault   = "default"
 	UserThemeBlue      = "blue"
 	UserThemeSlate     = "slate"

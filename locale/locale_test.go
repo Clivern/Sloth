@@ -22,6 +22,7 @@ func TestUnitLocale(t *testing.T) {
 		assert.Equal(t, "Account is not active.", T("en", "account_not_active"))
 		assert.Equal(t, "Account is not active.", T("", "account_not_active"))
 		assert.Equal(t, "Le compte n'est pas actif.", T("fr", "account_not_active"))
+		assert.Equal(t, "الحساب غير نشط.", T("ar", "account_not_active"))
 		assert.Equal(t, "Account is not active.", T("de", "account_not_active"))
 		assert.Equal(t, "missing_key", T("en", "missing_key"))
 	})
