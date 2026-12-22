@@ -21,7 +21,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/stripe/stripe-go/v87 v87.2.0
+	github.com/stripe/stripe-go/v87 v87.3.0
 	golang.org/x/crypto v0.60.0
 )
 
